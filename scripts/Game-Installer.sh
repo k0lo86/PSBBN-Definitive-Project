@@ -3534,7 +3534,11 @@ case "$lang" in
     hun)
         OPL_LANG="Hungarian"
         R3CONFIG_LANG="en"
-       ;;
+        ;;
+    pol)
+        OPL_LANG="Polish"
+        R3CONFIG_LANG="pl"
+        ;;
     *)
         OPL_LANG="English (internal)"
         R3CONFIG_LANG="en"

@@ -1,4 +1,4 @@
-﻿#Requires -Version 5.1
+#Requires -Version 5.1
 
 # User must open its execution policy by running
 # `Set-ExecutionPolicy -ExecutionPolicy Unrestricted`
@@ -71,6 +71,7 @@ switch -wildcard ($winLang) {
     "it*" { $winLang = "ita" }
     "pt*" { $winLang = "por" }
     "hu*" { $winLang = "hun" }
+    "pl*" { $winLang = "pol" }
     default { $winLang = "eng" }
 }
 
@@ -450,6 +451,53 @@ $TEXT = @{
         error_10 = "Realice una búsqueda web de '0x80041031,Get-Disk' para encontrar soluciones."
         error_11 = "WSL no está disponible en este ordenador."
         error_12 = "Las unidades USB y los lectores de tarjetas SD no son compatibles con el lanzador PSBBN para Windows."
+  }
+
+  pol = @{
+        prompt_01 = "Musisz zrestartować komputer, aby zastosować nowo zainstalowane funkcje."
+        prompt_02 = "Po ponownym uruchomieniu komputera po prostu uruchom ten skrypt ponownie."
+        prompt_03 = "Twój komputer zostanie zrestartowany. Zapisz swoją pracę, wpisz 'restart' i naciśnij ENTER."
+        prompt_04 = "Dystrybucja WSL poprosi Cię o ustawienie nazwy użytkownika i hasła."
+        prompt_05 = "Nazwa użytkownika musi zaczynać się od małej litery i zawierać tylko litery i cyfry."
+        prompt_06 = "Musisz ustawić hasło."
+        prompt_07 = "Po zakończeniu wpisz 'exit' i naciśnij ENTER, aby kontynuować."
+        prompt_08 = "Lista dostępnych dysków:"
+        prompt_09 = "Wybierz dysk dla PSBBN, wpisując jego numer, lub naciśnij 'r', aby odświeżyć listę."
+        prompt_10 = "Nieprawidłowe dane. Spróbuj ponownie."
+        prompt_11 = "Wybrany numer dysku:"
+        prompt_12 = "Poprzednio używano następującej ścieżki:"
+        prompt_13 = "Czy chcesz nadal z niej korzystać?"
+        prompt_14 = "Następnie zostaniesz poproszony o wybranie lub utworzenie folderu na swoim komputerze (np. C:\PSBBN)."
+        prompt_15 = "Ten folder jest przeznaczony na wszystkie gry, muzykę, filmy i obrazy, które zamierzasz zainstalować."
+        prompt_16 = "Wybrano następującą ścieżkę:"
+        prompt_17 = "Przed kontynuacją możesz dodać swoje gry i inne multimedia do tego folderu:"
+        prompt_18 = "Więcej informacji znajdziesz w pliku Readme projektu PSBBN Definitive Project."
+        prompt_19 = "Wybrano dysk sieciowy, więc musi on zostać zamontowany. Zostaniesz poproszony o podanie hasła Linux."
+        prompt_20 = "Dysk sieciowy musi zostać odmontowany. Zostaniesz poproszony o podanie hasła Linux."
+        prompt_21 = "Miłej zabawy z PSBBN!"
+
+        warn_01 = "PSBBN wymaga dysku o minimalnej pojemności 32 GB."
+        warn_02 = "Wirtualizacja nie jest włączona. Jest ona wymagana do uruchamiania skryptów PSBBN."
+        warn_03 = "Jeśli posiadasz procesor AMD, włącz SVM w swoim BIOS-ie."
+        warn_04 = "Jeśli posiadasz procesor Intel, włącz VT-x w swoim BIOS-ie."
+        warn_05 = "Skonsultuj się z instrukcją płyty głównej, jeśli masz trudności ze znalezieniem tego ustawienia."
+        warn_06 = "Nie powinieneś przechowywać swoich plików w systemie plików Linux."
+        warn_07 = "Utwórz folder na swoim dysku Windows i umieść tam pliki ISO oraz inne pliki."
+        warn_08 = "Po wykonaniu tej czynności możesz uruchomić ten skrypt ponownie i wybrać nowy folder."
+        warn_09 = "Nie wybrano żadnego folderu. Uruchom ten skrypt ponownie i wybierz folder."
+
+        error_01 = "Twoja wersja systemu Windows nie jest aktualna."
+        error_02 = "Wymagana jest kompilacja systemu nowsza niż 19041."
+        error_03 = "Skrypt nie mógł zainstalować programu Git i dlatego nie może kontynuować."
+        error_04 = "Sprawdź połączenie internetowe i spróbuj uruchomić skrypt ponownie."
+        error_05 = "Jeśli problem będzie się powtarzał, spróbuj ustawić tryb sieciowy WSL na 'mirrored' i spróbuj ponownie."
+        error_06 = "Aby to zrobić, otwórz aplikację 'WSL Settings', a następnie zakładkę 'Networking'."
+        error_07 = "Powinieneś tam zobaczyć opcję 'Networking Mode'. Wybierz 'Mirrored'."
+        error_08 = "Skrypt nie mógł wylistować dysków."
+        error_09 = "Jest to często spowodowane uszkodzonym repozytorium WMI."
+        error_10 = "Wyszukaj w sieci '0x80041031,Get-Disk', aby znaleźć rozwiązania."
+        error_11 = "WSL nie jest dostępny na tym komputerze."
+        error_12 = "Pendrive'y USB i czytniki kart SD nie są obsługiwane przez program PSBBN Launcher dla Windows."
   }
 }
 
