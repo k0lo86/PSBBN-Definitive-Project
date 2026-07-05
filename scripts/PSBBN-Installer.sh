@@ -943,6 +943,10 @@ if [ "$MODE" = "install" ]; then
             lang="hun"
             LANG_DISPLAY="Hungarian"
             ;;
+        pol)
+            lang="pol"
+            LANG_DISPLAY="Polish"
+            ;;
         *)
             echo
             echo "Unsupported language. Defaulting to English." >> "${LOG_FILE}"

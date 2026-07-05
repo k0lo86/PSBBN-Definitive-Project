@@ -126,6 +126,9 @@ case "$SYS_LANG" in
     pt*|po*)
         LANG_FILE="por"
         ;;
+    pl*)
+        LANG_FILE="pol"
+        ;;
     #hu*)
     #    LANG_FILE="hun"
     #   ;;

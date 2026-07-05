@@ -1180,6 +1180,7 @@ option_three() {
             CHANGE_LANGUAGE_7
             CHANGE_LANGUAGE_8
             CHANGE_LANGUAGE_9
+            CHANGE_LANGUAGE_18
         )
         center_menu
         printf "%*s%s\n\n" "$((padding - 3))" "" "${UI_TEXT[CHANGE_LANGUAGE_1]}"
@@ -1191,6 +1192,7 @@ option_three() {
         printf "%*s%s\n\n" "$padding" "6) " "${UI_TEXT[CHANGE_LANGUAGE_7]}"
         printf "%*s%s\n\n" "$padding" "7) " "${UI_TEXT[CHANGE_LANGUAGE_8]}"
         printf "%*s%s\n\n" "$padding" "8) " "${UI_TEXT[CHANGE_LANGUAGE_9]}"
+        printf "%*s%s\n\n" "$padding" "9) " "${UI_TEXT[CHANGE_LANGUAGE_18]}"
         printf "%*s%s\n\n" "$padding" "b) " "${UI_TEXT[MENU_BACK]}"
         printf "%*s%s " "$((padding - 3))" "" "${UI_TEXT[MENU_PROMPT]}"
         read -rp "" choice
@@ -1250,6 +1252,13 @@ option_three() {
                 OPL_LANG="Spanish"
                 R3CONFIG_LANG="es"
                 LANG_DISPLAY="${UI_TEXT[CHANGE_LANGUAGE_9]}"
+                break
+                ;;
+            9)
+                lang="pol"
+                OPL_LANG="Polish"
+                R3CONFIG_LANG="pl"
+                LANG_DISPLAY="${UI_TEXT[CHANGE_LANGUAGE_18]}"
                 break
                 ;;
             b|B)

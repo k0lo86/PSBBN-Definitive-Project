@@ -1,0 +1,15 @@
+• Dodano pełną lokalizację dla języków: angielskiego, japońskiego, francuskiego, hiszpańskiego, niemieckiego, włoskiego i portugalskiego (Brazylia). Język jest wykrywany automatycznie (domyślnym językiem jest angielski). (Użytkownicy systemu Windows muszą zaktualizować program PSBBN Launcher).
+
+• Dodano funkcję wyboru gier (Game Selector), która pozwala wybrać, które gry mają pojawiać się w Kolekcji Gier (Game Collection) oraz w Przeglądarce.
+
+• Gry PS1 są teraz instalowane na partycji exFAT wraz z grami i aplikacjami dla PS2.
+
+• Gry PS1 zapisane w sieci lokalnej (udział SMB) mogą być teraz uruchamiane z poziomu Kolekcji Gier oraz Przeglądarki.
+
+• Dodano aplikację POPSLoader do przeglądania i uruchamiania gier PS1. Można ją uruchomić z poziomu menu lub przytrzymując przycisk △ podczas uruchamiania konsoli.
+
+• Dodano integrację POPSLoader z Instalatorem Gier, w tym automatyczne pobieranie okładek i grafik.
+
+• Zastąpiono wLaunchELF-ISR nową wersją wLaunchELF-R3Z, dodając obsługę partycji exFAT dysku wewnętrznego. Można ją teraz uruchomić przytrzymując przycisk START podczas włączania konsoli.
+
+• Zastąpiono OSDMenu Configurator nową aplikacją R3CONFIGURATOR, dodając obsługę wielu języków.
